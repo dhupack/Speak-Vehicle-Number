@@ -36,7 +36,7 @@ def speak_vehicle_number(vehicle):
     numbers = re.findall(r'\d+', vehicle)
 
     if not numbers:
-        return "कोई नंबर नहीं मिला"
+        return ""
 
     # Last numeric part
     number = numbers[-1]
